@@ -54,19 +54,23 @@
     "proof": [
       {
         "number": "TH Wildau",
-        "label": "Wissenschaftlicher Mitarbeiter"
+        "label": "Wissenschaftlicher Mitarbeiter",
+        "kind": "affiliation"
       },
       {
         "number": "TU Dresden",
-        "label": "Doktorand"
+        "label": "Doktorand",
+        "kind": "affiliation"
       },
       {
-        "number": "ORCID",
-        "label": "Forschenden-ID"
+        "kind": "journal",
+        "label": "Zeitschriftenartikel",
+        "url": "/research-outputs/#publications"
       },
       {
-        "number": "Open Science",
-        "label": "Daten & Software"
+        "kind": "software",
+        "label": "Forschungssoftware-Projekte",
+        "url": "/research-outputs/#data-software"
       }
     ],
     "selectedTitle": "Ausgewählte Forschungs- und Transferprojekte",
