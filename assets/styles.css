@@ -83,3 +83,15 @@ details{border-color:rgba(255,255,255,.12)}
 .experience-content{min-width:0}.experience-project{display:grid;gap:4px;margin-bottom:18px;padding:14px 16px;border-left:3px solid var(--accent);background:rgba(100,181,246,.07);border-radius:0 10px 10px 0}.experience-project span,.experience-section-label{font-size:.74rem;font-weight:850;letter-spacing:.11em;text-transform:uppercase;color:var(--accent-dark)}.experience-project strong{font-size:1rem;line-height:1.45;color:var(--ink)}.experience-section-label{margin:0 0 7px}.outcomes-label{margin-top:20px}.outcome-grid{display:flex;flex-wrap:wrap;gap:8px}.outcome-item{display:inline-flex;align-items:center;min-height:38px;padding:.45rem .72rem;border:1px solid rgba(100,181,246,.3);border-radius:10px;background:rgba(100,181,246,.08);color:#d8efff;font-size:.82rem;font-weight:750}.experience-highlights{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.experience-highlight{padding:20px}.experience-highlight strong{display:block;font-size:1.7rem;letter-spacing:-.035em;color:var(--ink)}.experience-highlight span{display:block;margin-top:4px;color:var(--muted);font-size:.87rem}.experience-card .tag-row{margin-top:18px}.experience-card ul{color:var(--ink-2)}
 @media(max-width:960px){.experience-highlights{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.experience-highlights{grid-template-columns:1fr}.experience-project{margin-top:2px}}
+
+/* Academic identity and impact cards */
+.stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.stat{min-width:0;display:block;overflow-wrap:anywhere;line-height:1.35}
+.stat-affiliation strong{font-size:clamp(1.05rem,2.1vw,1.35rem);letter-spacing:-.02em}
+.stat-link{text-decoration:none;transition:background .15s,border-color .15s}
+.stat-link strong{font-size:2rem;color:var(--ink)}
+.stat-link:hover,.stat-link:focus-visible{background:var(--accent-soft);border-color:var(--accent)}
+.stat-link:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.stat-link span::after{content:" ↗";color:var(--accent)}
+@media(max-width:360px){.stat{padding:10px}.stat-grid{gap:8px}.stat-link strong{font-size:1.65rem}}
+#publications,#data-software{scroll-margin-top:100px}

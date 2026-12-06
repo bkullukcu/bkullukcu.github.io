@@ -54,19 +54,23 @@
     "proof": [
       {
         "number": "TH Wildau",
-        "label": "Research associate"
+        "label": "Research associate",
+        "kind": "affiliation"
       },
       {
         "number": "TU Dresden",
-        "label": "Doctoral researcher"
+        "label": "Doctoral researcher",
+        "kind": "affiliation"
       },
       {
-        "number": "ORCID",
-        "label": "Researcher identifier"
+        "kind": "journal",
+        "label": "Journal articles",
+        "url": "/research-outputs/#publications"
       },
       {
-        "number": "Open science",
-        "label": "Data & software"
+        "kind": "software",
+        "label": "Research software projects",
+        "url": "/research-outputs/#data-software"
       }
     ],
     "selectedTitle": "Selected research & transfer projects",
