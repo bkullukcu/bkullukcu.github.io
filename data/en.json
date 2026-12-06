@@ -1,88 +1,88 @@
 {
   "meta": {
     "siteName": "Berkay Kullukçu",
-    "description": "Industry-focused portfolio of Berkay Kullukçu, an acoustics, vibration, signal-processing, and test engineer based in Berlin."
+    "description": "Academic website of Berkay Kullukcu (Berkay Kullukçu), research associate at TH Wildau and doctoral researcher at TU Dresden: vibroacoustics, structural health monitoring and vehicle psychoacoustics."
   },
   "nav": {
     "home": "Home",
-    "work": "Selected Work",
-    "experience": "Experience",
+    "work": "Research",
+    "experience": "Experience & Teaching",
     "talks": "Talks",
-    "outputs": "Research Outputs",
+    "outputs": "Publications & Software",
     "contact": "Contact",
-    "cv": "Download CV",
+    "cv": "CV",
     "menu": "Menu"
   },
   "footer": {
-    "tagline": "Acoustics, vibration, signal processing, and experimental engineering.",
+    "tagline": "Acoustics and vibroacoustics research · measurement, perception and diagnostics.",
     "location": "Berlin, Germany",
     "copyright": "Berkay Kullukçu"
   },
   "home": {
-    "eyebrow": "Berlin-based R&D engineer",
-    "title": "Hi, I’m Berkay.",
-    "headline": "Acoustics, Vibration & Signal Processing Engineer",
-    "intro": "I develop measurement, signal-processing, and validation methods for audio, vehicle, rail, and sensor systems.",
+    "eyebrow": "TH Wildau · TU Dresden",
+    "title": "Berkay Kullukçu",
+    "headline": "Acoustics & Vibroacoustics Researcher",
+    "intro": "I am a research associate at TH Wildau and a doctoral researcher at TU Dresden. My research connects experimental sound and vibration measurements with structural condition monitoring and human sound perception.",
     "tags": [
-      "MATLAB & Python",
-      "Psychoacoustics",
-      "Vibro-acoustic testing",
-      "Condition monitoring",
-      "COMSOL",
-      "Statistical modelling"
+      "Vibroacoustics",
+      "Structural health monitoring",
+      "Vehicle psychoacoustics",
+      "Experimental modal analysis",
+      "Signal processing",
+      "Open science"
     ],
-    "primary": "View selected work",
+    "primary": "Explore research",
     "secondary": "Download CV",
-    "valueTitle": "Where I create value",
+    "valueTitle": "Research areas",
     "values": [
       {
-        "icon": "wave",
-        "title": "Audio & acoustic product development",
-        "text": "Psychoacoustic evaluation, sound-quality analysis, listening tests, acoustic measurements, and perceptual modelling."
+        "icon": "test",
+        "title": "Vibroacoustics & condition monitoring",
+        "text": "Experimental structural dynamics, laser Doppler vibrometry, acoustic emission and vibration-based diagnostics for bolted and rail-vehicle structures."
       },
       {
-        "icon": "test",
-        "title": "Test & validation engineering",
-        "text": "Experimental design, measurement systems, prototype testing, statistical evaluation, and root-cause analysis."
+        "icon": "wave",
+        "title": "Vehicle psychoacoustics",
+        "text": "Human perception of vehicle warning sounds (AVAS), sound quality, detectability, annoyance and spatial hearing."
       },
       {
         "icon": "signal",
-        "title": "Signal processing & diagnostics",
-        "text": "Acoustic and vibration feature extraction, condition monitoring, MATLAB/Python analysis, and data-driven engineering decisions."
+        "title": "Methods & open science",
+        "text": "Signal processing, physically motivated modelling, experimental validation, reproducible datasets and research software."
       }
     ],
     "proof": [
       {
-        "number": "4",
-        "label": "journal articles"
+        "number": "TH Wildau",
+        "label": "Research associate"
       },
       {
-        "number": "8",
-        "label": "conference papers"
+        "number": "TU Dresden",
+        "label": "Doctoral researcher"
       },
       {
-        "number": "3",
-        "label": "patents"
+        "number": "ORCID",
+        "label": "Researcher identifier"
       },
       {
-        "number": "C1 / C1",
-        "label": "German / English"
+        "number": "Open science",
+        "label": "Data & software"
       }
     ],
-    "selectedTitle": "Selected engineering work",
-    "selectedIntro": "Five projects that show how I move from an engineering question to measurement, analysis, and a defensible result.",
-    "experienceTitle": "Experience snapshot",
-    "experienceIntro": "Research and industrial work across acoustics, rail systems, aerospace, medical IoT, and sensor technology.",
-    "allWork": "View all case studies",
+    "selectedTitle": "Selected research & transfer projects",
+    "selectedIntro": "Research and engineering case studies, with links to public evidence and published results.",
+    "experienceTitle": "Academic & industrial experience",
+    "experienceIntro": "A research career supported by practical engineering experience.",
+    "allWork": "Explore research projects",
     "allExperience": "View full experience",
-    "ctaTitle": "Looking for an engineer who combines experimental acoustics, signal processing, and product-oriented testing?",
-    "ctaText": "I am interested in Berlin-based roles in acoustics, audio product development, vibration, test engineering, and signal processing.",
+    "ctaTitle": "Research collaboration",
+    "ctaText": "I welcome academic and industrial research discussions, seminar invitations and opportunities to share reproducible research methods in acoustics and vibroacoustics.",
     "ctaButton": "Contact me"
   },
   "work": {
-    "eyebrow": "Case studies",
-    "title": "Selected Work",
-    "intro": "Each case study is structured around the engineering problem, my responsibility, the approach, the result, and its industrial relevance.",
+    "eyebrow": "Research & transfer",
+    "title": "Research",
+    "intro": "Selected research and engineering projects, with methods, contributions, limitations and public evidence.",
     "labels": {
       "problem": "Engineering problem",
       "contribution": "My contribution",
@@ -93,15 +93,15 @@
     }
   },
   "experiencePage": {
-    "eyebrow": "Professional background",
-    "title": "Experience",
-    "intro": "A reverse-chronological view of the work most relevant to industrial R&D, test, acoustic, and signal-processing roles.",
+    "eyebrow": "Academic & industrial background",
+    "title": "Experience & Teaching",
+    "intro": "Academic research, teaching-related activities and industrial engineering experience.",
     "skillsTitle": "Technical capabilities",
     "additionalTitle": "Additional engineering experience",
     "educationTitle": "Education",
     "awardsTitle": "Awards, Scholarships & Competitive Funding",
     "cvTitle": "Full CV",
-    "cvText": "Download the complete application document in your preferred language.",
+    "cvText": "Download the available CV in your preferred language.",
     "outputsLink": "View publications, patents, and academic service",
     "projectLabel": "Project / focus",
     "responsibilitiesLabel": "Engineering contribution",
@@ -120,13 +120,14 @@
     "presented": "Presented"
   },
   "outputsPage": {
-    "eyebrow": "Evidence archive",
-    "title": "Research Outputs",
-    "intro": "The complete record is kept here so case studies and experience pages can stay concise.",
+    "eyebrow": "Research record",
+    "title": "Publications, Data & Software",
+    "intro": "Journal articles, conference contributions, preprints, research data and software. Publication and release status are distinguished.",
     "filters": {
       "all": "All",
       "journal": "Journal articles",
       "conference": "Conference papers",
+      "preprint": "Preprints",
       "thesis": "Thesis",
       "patent": "Patents",
       "service": "Academic service"
@@ -136,8 +137,8 @@
   },
   "contactPage": {
     "eyebrow": "Contact",
-    "title": "Let’s discuss the role and the engineering problem.",
-    "intro": "I am interested in Berlin-based opportunities in acoustics, audio product development, vibration, test and validation, signal processing, and sensor-based R&D.",
+    "title": "Research collaboration & contact",
+    "intro": "For research collaboration, invited talks, academic exchange and industrial research transfer in acoustics, vibroacoustics and condition monitoring.",
     "email": "Email Berkay",
     "linkedin": "LinkedIn",
     "location": "Berlin, Germany",
@@ -657,6 +658,24 @@
   },
   "publications": [
     {
+      "title": "Full-field laser-Doppler-vibrometry FRF dataset for a four-bolt aluminum plate under bolt-torque variation",
+      "authors": "B. Kullukcu, D. Hannebauer",
+      "venue": "Data in Brief",
+      "year": "2026",
+      "type": "Journal article",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352340926008772",
+      "linkLabel": "Published article"
+    },
+    {
+      "title": "Screening bolt loosening in a four-bolt plate with global FRF correlation and local FRAC maps from full-field laser Doppler vibrometry",
+      "authors": "B. Kullukcu, R. Pianowski, M. S. Özer, E. Altinsoy, D. Hannebauer",
+      "venue": "arXiv:2609.05218",
+      "year": "2026",
+      "type": "Preprint",
+      "url": "https://arxiv.org/abs/2609.05218",
+      "linkLabel": "Preprint (not peer reviewed)"
+    },
+    {
       "title": "Investigating perceptual discrimination thresholds for attributes of whole-body vibration",
       "authors": "B. Kullukçu, J. Krautwurm, S. Merchel, R. Rosenkranz, M. E. Altinsoy",
       "venue": "Scientific Reports",
@@ -671,8 +690,8 @@
       "venue": "32nd International Conference on Sound and Vibration (ICSV32), Istanbul, Turkey",
       "year": "2026",
       "type": "Conference paper",
-      "url": "https://arxiv.org/pdf/2607.10368",
-      "linkLabel": "Proceedings paper"
+      "url": "https://arxiv.org/abs/2607.10368",
+      "linkLabel": "Preprint version"
     },
     {
       "title": "Frequency-Modulated and Single-Tone Excitation to Reveal Vibro-Acoustic Nonlinearities in Loosened Bolted Joints",
@@ -680,8 +699,10 @@
       "venue": "Forum Acusticum, Graz, Austria",
       "year": "2026",
       "type": "Conference paper",
-      "url": "https://arxiv.org/pdf/2605.29950",
-      "linkLabel": "Preprint"
+      "url": "https://arxiv.org/abs/2605.29950",
+      "linkLabel": "Preprint version",
+      "relatedUrl": "https://indico.iem.at/event/10/contributions/4649/",
+      "relatedLabel": "Conference record"
     },
     {
       "title": "SIAMIS: Experimental Study on the Acoustic Behavior of Bolted Joints Under Varying Tightening Torques",
@@ -841,7 +862,7 @@
       "date": "8–12 September 2026",
       "location": "Graz, Austria",
       "session": "Programme time to be announced",
-      "status": "Upcoming accepted presentation",
+      "status": "Presented",
       "abstract": "Loss of preload changes the stiffness, damping, and nonlinear response of a bolted joint. A laboratory demonstrator was investigated at several preload levels using a triaxial accelerometer and a microphone under single-tone and frequency-modulated excitation. Harmonic content and additional spectral components were evaluated as vibro-acoustic indicators for distinguishing loosened from highly preloaded states.",
       "paperUrl": "https://arxiv.org/pdf/2605.29950",
       "paperLabel": "Open preprint",
@@ -939,6 +960,75 @@
     "email": "mailto:berkay.kullukcu@tu-dresden.de",
     "linkedin": "https://www.linkedin.com/in/bkullukcu",
     "github": "https://github.com/bkullukcu",
-    "scholar": "https://scholar.google.com/citations?user=1P4pBzQAAAAJ&hl=en"
+    "scholar": "https://scholar.google.com/citations?user=1P4pBzQAAAAJ&hl=en",
+    "orcid": "https://orcid.org/0000-0002-0784-1537",
+    "researchgate": "https://www.researchgate.net/profile/Berkay-Kullukcu-2"
+  },
+  "software": [
+    {
+      "title": "SparseLDV-QA",
+      "version": "v0.8.2",
+      "url": "https://github.com/bkullukcu/SparseLDV-QA",
+      "doi": "https://doi.org/10.5281/zenodo.23661585",
+      "description": "Sensor placement and complex FRF reconstruction for sparse vibrometry; held-out reconstruction quality assessment."
+    },
+    {
+      "title": "SemanticAVAS",
+      "version": "v0.9.1",
+      "url": "https://github.com/bkullukcu/SemanticAVAS",
+      "doi": "https://doi.org/10.5281/zenodo.24449522",
+      "description": "Listener-based semantic sound profiles, target matching and acoustic-to-semantic prediction for vehicle warning sounds."
+    },
+    {
+      "title": "ModalBridge",
+      "version": "v0.9.2",
+      "url": "https://github.com/bkullukcu/ModalBridge",
+      "doi": "https://doi.org/10.5281/zenodo.23661623",
+      "description": "Complex vibration-response correspondence with physical DOF alignment and explicit handling of ambiguous matches."
+    }
+  ],
+  "academic": {
+    "softwareTitle": "Research software",
+    "softwareIntro": "Public research software previews; versioned releases are distinct from peer-reviewed journal articles.",
+    "dataTitle": "Open research data",
+    "dataIntro": "Full-field LDV frequency response data from a four-bolt aluminium plate under controlled bolt-torque variation.",
+    "dataset": "Zenodo · v5 · DOI 10.5281/zenodo.22770267",
+    "dataUrl": "https://doi.org/10.5281/zenodo.22770267",
+    "articleUrl": "https://www.sciencedirect.com/science/article/pii/S2352340926008772",
+    "articleLabel": "Data in Brief article",
+    "newsTitle": "Recent research highlights",
+    "news": [
+      {
+        "date": "2026",
+        "title": "Full-field LDV dataset paper published in Data in Brief",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2352340926008772"
+      },
+      {
+        "date": "2026",
+        "title": "Open LDV dataset, version 5",
+        "url": "https://doi.org/10.5281/zenodo.22770267"
+      },
+      {
+        "date": "September 2026",
+        "title": "Forum Acusticum presentation on nonlinear bolt-loosening diagnostics",
+        "url": "https://indico.iem.at/event/10/contributions/4649/"
+      }
+    ],
+    "teachingTitle": "Teaching & knowledge transfer",
+    "teachingText": "Student supervision in vehicle sound design and practical acoustic-measurement projects at TU Dresden, alongside conference presentations and reproducible research resources.",
+    "teachingLinks": [
+      {
+        "title": "Conference talks",
+        "url": "/talks/"
+      },
+      {
+        "title": "Research software & data",
+        "url": "/research-outputs/#data-software"
+      }
+    ],
+    "awardsLink": "Awards & competitive funding",
+    "previewLabel": "Research software preview",
+    "codeLabel": "GitHub",
+    "doiLabel": "Zenodo DOI"
   }
 }
