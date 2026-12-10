@@ -975,7 +975,8 @@
     "researchgate": "https://www.researchgate.net/profile/Berkay-Kullukcu-2",
     "emailWildau": "mailto:berkay.kullukcu@th-wildau.de",
     "bluesky": "https://bsky.app/profile/bkullukcu.bsky.social",
-    "kudos": "https://www.growkudos.com/profile/berkay_kullukcu"
+    "kudos": "https://www.growkudos.com/profile/berkay_kullukcu",
+    "huggingface": "https://huggingface.co/bkullukcu"
   },
   "software": [
     {
@@ -985,21 +986,27 @@
       "doi": "https://doi.org/10.5281/zenodo.23661585",
       "description": "Sensor placement and complex FRF reconstruction for sparse vibrometry; held-out reconstruction quality assessment.",
       "releaseUrl": "https://github.com/bkullukcu/SparseLDV-QA/releases/tag/v0.8.3",
-      "doiVersion": "v0.8.2"
+      "doiVersion": "v0.8.2",
+      "demoUrl": "https://huggingface.co/spaces/bkullukcu/SparseLDV-QA",
+      "demoDescription": "Explore measurement-point selection and reconstruction errors on synthetic complex FRFs."
     },
     {
       "title": "SemanticAVAS",
       "version": "v0.9.1",
       "url": "https://github.com/bkullukcu/SemanticAVAS",
       "doi": "https://doi.org/10.5281/zenodo.24449522",
-      "description": "Listener-based semantic sound profiles, target matching and acoustic-to-semantic prediction for vehicle warning sounds."
+      "description": "Listener-based semantic sound profiles, target matching and acoustic-to-semantic prediction for vehicle warning sounds.",
+      "demoUrl": "https://huggingface.co/spaces/bkullukcu/SemanticAVAS",
+      "demoDescription": "Explore target matching with synthetic listener ratings and illustrative, uncalibrated audio."
     },
     {
       "title": "ModalBridge",
       "version": "v0.9.2",
       "url": "https://github.com/bkullukcu/ModalBridge",
       "doi": "https://doi.org/10.5281/zenodo.23661623",
-      "description": "Complex vibration-response correspondence with physical DOF alignment and explicit handling of ambiguous matches."
+      "description": "Complex vibration-response correspondence with physical DOF alignment and explicit handling of ambiguous matches.",
+      "demoUrl": "https://huggingface.co/spaces/bkullukcu/ModalBridge",
+      "demoDescription": "Explore complex MAC, DOF alignment and matching decisions on a synthetic fixture."
     }
   ],
   "academic": {
@@ -1044,6 +1051,8 @@
     "awardsLink": "Awards & competitive funding",
     "previewLabel": "Research software preview",
     "codeLabel": "GitHub",
-    "doiLabel": "Zenodo DOI"
+    "doiLabel": "Zenodo DOI",
+    "demoLabel": "Interactive demo",
+    "demoScope": "Browser-based demonstrations use synthetic examples, not independent experimental validation."
   }
 }
