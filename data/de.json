@@ -668,7 +668,10 @@
       "year": "2026",
       "type": "Zeitschriftenartikel",
       "url": "https://www.sciencedirect.com/science/article/pii/S2352340926008772",
-      "linkLabel": "Publizierter Artikel"
+      "linkLabel": "Publizierter Artikel",
+      "doi": "https://doi.org/10.1016/j.dib.2026.113331",
+      "relatedUrl": "https://doi.org/10.5281/zenodo.22770267",
+      "relatedLabel": "Offener Datensatz"
     },
     {
       "title": "Screening bolt loosening in a four-bolt plate with global FRF correlation and local FRAC maps from full-field laser Doppler vibrometry",
@@ -677,7 +680,10 @@
       "year": "2026",
       "type": "Preprint",
       "url": "https://arxiv.org/abs/2609.05218",
-      "linkLabel": "Preprint (nicht begutachtet)"
+      "linkLabel": "Preprint (nicht begutachtet)",
+      "doi": "https://doi.org/10.48550/arXiv.2609.05218",
+      "relatedUrl": "https://doi.org/10.1016/j.dib.2026.113331",
+      "relatedLabel": "Zugehöriger Datenartikel"
     },
     {
       "title": "Investigating perceptual discrimination thresholds for attributes of whole-body vibration",
@@ -966,29 +972,41 @@
     "github": "https://github.com/bkullukcu",
     "scholar": "https://scholar.google.com/citations?user=1P4pBzQAAAAJ&hl=en",
     "orcid": "https://orcid.org/0000-0002-0784-1537",
-    "researchgate": "https://www.researchgate.net/profile/Berkay-Kullukcu-2"
+    "researchgate": "https://www.researchgate.net/profile/Berkay-Kullukcu-2",
+    "emailWildau": "mailto:berkay.kullukcu@th-wildau.de",
+    "bluesky": "https://bsky.app/profile/bkullukcu.bsky.social",
+    "kudos": "https://www.growkudos.com/profile/berkay_kullukcu",
+    "huggingface": "https://huggingface.co/bkullukcu"
   },
   "software": [
     {
       "title": "SparseLDV-QA",
-      "version": "v0.8.2",
+      "version": "v0.8.3",
       "url": "https://github.com/bkullukcu/SparseLDV-QA",
       "doi": "https://doi.org/10.5281/zenodo.23661585",
-      "description": "Messpunktauswahl und Rekonstruktion komplexer Frequenzgänge für sparse Vibrometrie; Qualitätsbewertung an zurückgehaltenen Messpunkten."
+      "description": "Messpunktauswahl und Rekonstruktion komplexer Frequenzgänge für sparse Vibrometrie; Qualitätsbewertung an zurückgehaltenen Messpunkten.",
+      "releaseUrl": "https://github.com/bkullukcu/SparseLDV-QA/releases/tag/v0.8.3",
+      "doiVersion": "v0.8.2",
+      "demoUrl": "https://huggingface.co/spaces/bkullukcu/SparseLDV-QA",
+      "demoDescription": "Messpunktauswahl und Rekonstruktionsfehler anhand synthetischer komplexer Frequenzgänge erkunden."
     },
     {
       "title": "SemanticAVAS",
       "version": "v0.9.1",
       "url": "https://github.com/bkullukcu/SemanticAVAS",
       "doi": "https://doi.org/10.5281/zenodo.24449522",
-      "description": "Hörerbasierte semantische Klangprofile, Zielprofilabgleich und Vorhersage semantischer Attribute von Fahrzeugwarntönen."
+      "description": "Hörerbasierte semantische Klangprofile, Zielprofilabgleich und Vorhersage semantischer Attribute von Fahrzeugwarntönen.",
+      "demoUrl": "https://huggingface.co/spaces/bkullukcu/SemanticAVAS",
+      "demoDescription": "Zielprofilabgleich anhand synthetischer Hörbewertungen und beispielhafter, unkalibrierter Audiosignale erkunden."
     },
     {
       "title": "ModalBridge",
       "version": "v0.9.2",
       "url": "https://github.com/bkullukcu/ModalBridge",
       "doi": "https://doi.org/10.5281/zenodo.23661623",
-      "description": "Zuordnung komplexer Schwingungsantworten mit physikalischer Freiheitsgradzuordnung und Berücksichtigung mehrdeutiger Zuordnungen."
+      "description": "Zuordnung komplexer Schwingungsantworten mit physikalischer Freiheitsgradzuordnung und Berücksichtigung mehrdeutiger Zuordnungen.",
+      "demoUrl": "https://huggingface.co/spaces/bkullukcu/ModalBridge",
+      "demoDescription": "Komplexen MAC, Freiheitsgradzuordnung und Zuordnungsentscheidungen anhand eines synthetischen Beispiels erkunden."
     }
   ],
   "academic": {
@@ -1033,6 +1051,8 @@
     "awardsLink": "Auszeichnungen & wettbewerbliche Förderung",
     "previewLabel": "Forschungssoftware (Vorschau)",
     "codeLabel": "GitHub",
-    "doiLabel": "Zenodo DOI"
+    "doiLabel": "Zenodo DOI",
+    "demoLabel": "Interaktive Demo",
+    "demoScope": "Browserbasierte Demonstrationen verwenden synthetische Beispiele und stellen keine unabhängige experimentelle Validierung dar."
   }
 }
